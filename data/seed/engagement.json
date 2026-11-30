@@ -1,0 +1,163 @@
+{
+  "ai": {
+    "at": 1796025500000,
+    "notes": {
+      "audit": [
+        "Internal readiness audit (19 to 28 Apr 2027): 12 of 15 areas green and 3 amber, with nothing red. Opinion: ready for 13 May 2027 with 3 observations.",
+        "Observation 1 (amber, data quality S.8(3)): 64,000 duplicate loyalty profiles still feed personalisation. Merge by 30 Jun 2027.",
+        "Observation 2 (amber, children S.9): 69 percent of teen members are still unverified. They are held in a transactional-only state with no profiling, which is compliant; the risk is commercial, not legal.",
+        "Observation 3 (amber, Consent Manager Rule 4): the API is ready but no registered Consent Manager is connected yet. Revisit once registrations are published.",
+        "The DPO was appointed voluntarily on 15 Jan 2027, and a voluntary DPIA of the loyalty app was completed on 30 Mar 2027 (SDF-style good practice, since Saffron is not designated).",
+        "Board sign-off on 30 Apr 2027. Hypercare until 13 May, then quarterly privacy reviews and an annual DPIA."
+      ],
+      "evidence": [
+        "All 11 requests are approved. Two were sent back once (the privacy notice for the missing Board complaint route, and the processor register for an unsigned Singapore addendum) and approved on resubmission."
+      ],
+      "gap": [
+        "Desk-based gap rating against the Act and Rules 2025: 7 red, 5 amber and 3 green across 15 obligation areas. Full register is in the readiness report.",
+        "RED Notice, Section 5 / Rule 3: 2021 policy written for SPDI Rules; no itemised data list, no Board complaint route, not standalone.",
+        "RED Consent, Section 6: one bundled 'I agree' checkbox covers terms, profiling and marketing; withdrawal is not as easy as giving consent.",
+        "RED Children, Section 9 / Rule 10: members aged 13 to 17 are profiled and sent targeted offers, which Section 9(2) prohibits outright. No parental verification.",
+        "RED Breach, Section 8(6) / Rule 7: no playbook, no customer intimation template, no route to the Board, no 72-hour report owner.",
+        "RED Processor contracts, Section 8(2): Salesforce and AWS on standard terms only; the WhatsApp BSP and Singapore support vendor have no data protection clauses.",
+        "RED Retention and erasure, Section 8(7) / Rule 8: no schedule; loyalty data kept indefinitely, including dormant accounts.",
+        "RED Rights and grievance, Sections 11 to 14 / Rule 14: no access, correction, erasure or nomination channel; no published grievance timeline.",
+        "AMBER Security, Section 8(5) / Rule 6: PCI scope is tokenised via Razorpay and AWS is encrypted at rest, but logs are kept 90 days (Rule 6 expects 1 year) and the analytics replica has broad access.",
+        "AMBER Contact person, Rule 9; Data quality, Section 8(3); Transfer register, Section 16; Consent Manager readiness, Rule 4.",
+        "GREEN Territorial scope understood; Razorpay payment flows tokenised; employee data has a clear Section 7(i) basis.",
+        "Penalty exposure if unchanged on 13 May 2027: up to Rs 250 crore (security), Rs 200 crore each (breach notice, children), Rs 50 crore residual. The Board weighs mitigation under Section 33(2), so visible progress matters."
+      ],
+      "implement": [
+        "Consent: the bundled checkbox was replaced by 6 purpose-level toggles on 9 Feb 2027, with one-tap withdrawal in Settings and 'STOP' on WhatsApp.",
+        "Children: under-18 targeting off since 11 Dec 2026. DigiLocker parental-consent flow live 8 Mar 2027; 31 percent of teen members verified, the rest held in a no-profiling, transactional-only state.",
+        "Rights: in-app Privacy Centre and web form live 1 Mar 2027 for access, correction, erasure and nomination; 30-day published grievance timeline.",
+        "Retention: schedule approved 20 Feb 2027. 2.33M non-consented marketing profiles suppressed and dormant accounts (no activity for 3 years) erased on 22 Apr 2027 after 48-hour notice.",
+        "Security: 1-year log retention and Singapore replica access cut from 41 to 6 people (Rule 6).",
+        "Consent Manager (Rule 4): consent ledger exposes an API so a registered Consent Manager can be connected later."
+      ],
+      "problem": [
+        "Sponsor: CFO (fictional). Day-to-day owner: Head of Legal, supported by the CISO and Head of CRM.",
+        "Deadline reset: board asked for 6 months (31 May 2027), but Sections 3 to 17 bite on 13 May 2027. Target go-live 30 April 2027.",
+        "Budget approved 11 Dec 2026: consent platform, DigiLocker integration and 1.5 FTE privacy operations."
+      ],
+      "remediation": [
+        "Wave 0, quick wins (1 to 11 Dec 2026): switch off profiling and targeted offers for members under 18; name an interim contact person (Rule 9); issue breach playbook v0.",
+        "Wave 1, foundations (14 Dec 2026 to 31 Jan 2027): data inventory and processor register; Rule 3 notice drafted in English, Hindi and Kannada; consent journey designed; Section 8(2) addenda sent to all processors.",
+        "Wave 2, build (1 Feb to 15 Mar 2027): consent ledger live in the app and web; re-permission campaign to 4.2M members (plan for 35 to 50 percent re-consent on marketing); rights and grievance portal; DigiLocker parental consent; log retention raised to 1 year.",
+        "Wave 3, prove (16 Mar to 30 Apr 2027): erase dormant and non-consented marketing data; breach tabletop including the 72-hour Board report; staff training for stores and support; internal readiness audit; board sign-off on 30 April.",
+        "Hypercare (1 to 13 May 2027): monitor withdrawal, rights and complaint volumes daily into enforcement day.",
+        "Critical path: the re-permission campaign. It must land after the festive freeze and before 15 March, or marketing to non-consented members stops on 13 May.",
+        "Owners: Head of Legal (notice, contracts, rights), Head of CRM (consent, campaign), CISO (security, breach), CHRO (training, employee notice), CTO (app changes).",
+        "Steering committee decisions (11 Dec 2026): keep the teen segment and verify parents through DigiLocker; voluntary DPO appointed; marketing re-consent target of 40 percent."
+      ],
+      "scope": [
+        "Role: Data Fiduciary for customer, loyalty, CCTV and employee data. AWS, Salesforce, the WhatsApp BSP, the support vendor and analytics tools are Data Processors. Razorpay acts as its own Fiduciary for payment data.",
+        "SDF: not designated, and no designations have been notified yet. 4.2M accounts with purchase history is large but not obviously SDF-scale. Treat as non-SDF, but run a voluntary DPIA on the loyalty app as a no-regret step.",
+        "Only digital personal data is in scope (Section 3). Paper till-receipt sign-ups become in scope the moment they are keyed into the CRM.",
+        "Lawful basis: marketing, personalisation and analytics need consent (Section 6). Order fulfilment can rely on Section 7(a). Employee data relies on 7(i). Store CCTV for security needs a documented basis; 7(a) does not fit cleanly, so use signage plus notice and keep retention short.",
+        "Cross-border: the Singapore analytics replica and support vendor are permitted today (Section 16 blacklist, no countries notified). Keep a transfer register so you can react to any notification.",
+        "Rule 8 Third Schedule 3-year erasure applies to e-commerce entities with 2 crore or more users; at 4.2M (0.42 crore) Saffron is below it, so set its own purpose-based retention. Verify against the gazetted text."
+      ]
+    },
+    "overlaps": [
+      "One data inventory serves notices, retention (Rule 8), rights requests and breach scoping",
+      "Rule 6 safeguards (encryption, access control, 1-year log retention) reuse any existing ISO 27001 or PCI DSS controls from the Razorpay integration",
+      "A single consent ledger proves Section 6 validity, powers withdrawal and feeds a future Consent Manager integration (Rule 4)"
+    ],
+    "priorities": [
+      "Re-permission 4.2M loyalty members with a Rule 3 standalone notice and itemised, purpose-specific consent before the festive-season freeze ends",
+      "Stop tracking and targeted offers to members under 18 now, then add verifiable parental consent (Rule 10, DigiLocker token) or raise the sign-up age to 18",
+      "Stand up a Rule 7 breach playbook: direct intimation to customers plus Board intimation and a 72-hour detailed report",
+      "Paper every processor under Section 8(2): AWS, Salesforce, the WhatsApp BSP, the Singapore support vendor, Razorpay",
+      "Publish a rights and grievance channel (Sections 11 to 14, Rule 14) and name a contact person (Rule 9)"
+    ],
+    "summary": "Saffron Lane is a consumer-scale Data Fiduciary with three high-exposure areas: bundled consent across 4.2M loyalty accounts, under-18 members with no verifiable parental consent (Section 9, up to Rs 200 crore), and no breach capability (Rule 7, up to Rs 200 crore). The six-month ask overruns the 13 May 2027 enforcement date, so the plan is compressed to 22 weeks with a 30 April 2027 go-live and a two-week buffer. The fastest credible path is consent and notice first, children's data second, then security, vendors and rights.",
+    "tasks": {
+      "audit": [
+        "Breach tabletop including the 72-hour Board report, by 15 Apr 2027",
+        "Board sign-off of DPDPA readiness on 30 Apr 2027"
+      ],
+      "evidence": [
+        "Current privacy policy and screenshots of every sign-up and consent screen",
+        "System list or data inventory covering CRM, app, e-commerce, analytics and HR",
+        "Loyalty membership breakdown by age band, showing members aged 13 to 17",
+        "Vendor list with the current contract or terms for each processor",
+        "Current log retention settings (AWS CloudTrail and CloudWatch, app logs)",
+        "Existing incident response plan or breach procedure, if any"
+      ],
+      "gap": [
+        "Score all 15 obligation areas red, amber or green with evidence references",
+        "Validate the desk findings in client interviews once evidence arrives",
+        "Quantify penalty exposure per gap for the steering committee"
+      ],
+      "implement": [
+        "Disable under-18 profiling, segmentation and targeted offers (Section 9(2)) by 11 Dec",
+        "Replace the bundled checkbox with purpose-level toggles and one-tap withdrawal",
+        "Raise CloudTrail and app log retention from 90 days to 1 year (Rule 6)",
+        "Restrict access to the Singapore analytics replica and pseudonymise member IDs",
+        "Add Rule 9 contact details and the grievance route to app, web and store signage"
+      ],
+      "remediation": [
+        "Publish the 22-week roadmap with weekly steering committee (Mondays)",
+        "Decide: verify parents via DigiLocker or raise the loyalty sign-up age to 18",
+        "Budget approval for a consent platform and DigiLocker integration",
+        "Agree the marketing re-permission target with the CMO"
+      ],
+      "scope": [
+        "Run data-mapping workshops with CRM, e-commerce, stores, HR and support (weeks 1-3)",
+        "Build the processor and transfer register covering AWS, Salesforce, WhatsApp BSP, Singapore support, analytics SDKs",
+        "Count active loyalty members aged 13 to 17 and list every processing activity touching them"
+      ]
+    }
+  },
+  "by": null,
+  "created": 1796025400000,
+  "done": {
+    "ai-audit-0": true,
+    "ai-audit-1": true,
+    "ai-gap-0": true,
+    "ai-gap-1": true,
+    "ai-gap-2": true,
+    "ai-implement-0": true,
+    "ai-implement-1": true,
+    "ai-implement-2": true,
+    "ai-implement-3": true,
+    "ai-implement-4": true,
+    "ai-remediation-0": true,
+    "ai-remediation-1": true,
+    "ai-remediation-2": true,
+    "ai-remediation-3": true,
+    "ai-scope-0": true,
+    "ai-scope-1": true,
+    "ai-scope-2": true,
+    "audit-dpdpa-0": true,
+    "audit-dpdpa-1": true,
+    "audit-dpdpa-2": true,
+    "audit-g-0": true,
+    "audit-g-1": true,
+    "gap-dpdpa-0": true,
+    "gap-g-0": true,
+    "gap-g-1": true,
+    "implement-dpdpa-0": true,
+    "implement-dpdpa-1": true,
+    "implement-dpdpa-2": true,
+    "implement-dpdpa-3": true,
+    "implement-dpdpa-4": true,
+    "implement-dpdpa-5": true,
+    "problem-g-0": true,
+    "problem-g-1": true,
+    "problem-g-2": true,
+    "remediation-g-0": true,
+    "remediation-g-1": true,
+    "remediation-g-2": true,
+    "remediation-g-3": true,
+    "scope-dpdpa-0": true,
+    "scope-dpdpa-1": true,
+    "scope-dpdpa-2": true
+  },
+  "frameworks": [
+    "dpdpa"
+  ],
+  "problem": "FICTIONAL TEST CLIENT. Saffron Lane Retail Pvt Ltd is a Bengaluru-based omnichannel fashion and home retailer: 140 stores, an e-commerce site and the 'Saffron Rewards' loyalty app (4.2 million Indian customer accounts, sign-up from age 13). About 1,800 employees. Stack: Shopify Plus storefront, in-house loyalty app on AWS (Mumbai, with analytics replicated to Singapore), Salesforce Marketing Cloud for email/SMS, WhatsApp Business API via a third-party BSP, a Singapore-based outsourced customer support vendor, Razorpay for payments, CCTV in all stores. Today: a 2021 privacy policy written for the IT Act/SPDI Rules, one 'I agree to Terms & Privacy Policy' checkbox at sign-up, marketing opt-out only, no data inventory, no breach playbook, no DPO. The board wants to be fully compliant with the DPDP Act 2023 and DPDP Rules 2025 within 6 months, before the 13 May 2027 enforcement date, without disrupting the festive-season loyalty campaigns.",
+  "title": "Saffron Lane Retail (fictional): DPDPA in 6 months"
+}

@@ -1,0 +1,1188 @@
+{
+ "frameworks": [
+  {
+   "id": "soc2",
+   "n": "SOC 2",
+   "cat": "Security assurance",
+   "scope": [
+    "Choose Trust Services Criteria in scope (Security plus Availability, Confidentiality, Processing Integrity, Privacy)",
+    "Define the system boundary and sub-service organisations (carve-out or inclusive)",
+    "Decide Type 1 or Type 2 and the observation window (3 to 12 months)"
+   ],
+   "gap": "Gap assessment against the 2017 TSC (CC1 to CC9) and points of focus",
+   "controls": [
+    "Quarterly access reviews and MFA (CC6.1 to CC6.3)",
+    "Change management with peer review and approval (CC8.1)",
+    "Annual risk assessment and risk register (CC3)",
+    "Vendor management including SOC report review (CC9.2)",
+    "Incident response plan with tabletop exercise (CC7.3 to CC7.5)",
+    "Security awareness training and background checks (CC1.4)"
+   ],
+   "evidence": [
+    "Quarterly user access review sign-off",
+    "Sample of change tickets showing approval and testing",
+    "Approved information security policy set",
+    "Annual risk assessment",
+    "Penetration test or vulnerability scan with remediation",
+    "Security training completion records"
+   ],
+   "cert": [
+    "Readiness assessment with a CPA firm",
+    "Type 1 report (point in time)",
+    "Type 2 fieldwork over the observation window"
+   ]
+  },
+  {
+   "id": "iso27001",
+   "n": "ISO/IEC 27001:2022",
+   "cat": "Security assurance",
+   "scope": [
+    "Write the ISMS scope statement with interfaces and dependencies (Clause 4.3)",
+    "List interested parties and their requirements (4.2)",
+    "Approve the information security policy and roles (5.2, 5.3)"
+   ],
+   "gap": "Gap assessment against Clauses 4 to 10 and the 93 Annex A controls",
+   "controls": [
+    "Risk assessment methodology and risk register (6.1.2)",
+    "Risk treatment plan and Statement of Applicability (6.1.3)",
+    "Access control and privileged access (A.5.15, A.8.2)",
+    "Supplier security (A.5.19 to A.5.22)",
+    "Logging, monitoring and threat intelligence (A.8.15, A.8.16, A.5.7)",
+    "Secure development and change management (A.8.25, A.8.32)"
+   ],
+   "evidence": [
+    "ISMS scope and information security policy",
+    "Risk register and risk treatment plan",
+    "Statement of Applicability",
+    "Internal audit report (9.2)",
+    "Management review minutes (9.3)",
+    "Nonconformity and corrective action log (10.2)"
+   ],
+   "cert": [
+    "Stage 1 documentation audit",
+    "Stage 2 certification audit",
+    "Surveillance audits in years 1 and 2, recertification in year 3"
+   ]
+  },
+  {
+   "id": "cis",
+   "n": "CIS Controls v8",
+   "cat": "Security assurance",
+   "scope": [
+    "Choose Implementation Group (IG1, IG2 or IG3)",
+    "Define enterprise assets and networks in scope",
+    "Name owners for each of the 18 controls"
+   ],
+   "gap": "Safeguard-level gap assessment for your Implementation Group",
+   "controls": [
+    "Enterprise asset and software inventory (Controls 1 and 2)",
+    "Data protection and secure configuration (Controls 3 and 4)",
+    "Account and access control management (Controls 5 and 6)",
+    "Continuous vulnerability management (Control 7)",
+    "Audit log management (Control 8)",
+    "Malware defences and data recovery (Controls 10 and 11)"
+   ],
+   "evidence": [
+    "Asset inventory export",
+    "Software allowlist or inventory",
+    "Secure configuration baselines",
+    "Vulnerability scan reports",
+    "Audit log retention settings",
+    "Backup restore test record"
+   ],
+   "cert": [
+    "Score safeguards against the IG target",
+    "Executive summary of coverage",
+    "Annual reassessment"
+   ]
+  },
+  {
+   "id": "cyber-essentials",
+   "n": "Cyber Essentials",
+   "cat": "Security assurance",
+   "scope": [
+    "Define the scope: whole organisation or a separately segmented sub-set",
+    "Include cloud services, home workers and BYOD per scoping rules",
+    "Choose Cyber Essentials or Cyber Essentials Plus"
+   ],
+   "gap": "Self-assessment against the Requirements for IT Infrastructure v3.3 question set",
+   "controls": [
+    "Firewalls and internet gateways",
+    "Secure configuration (remove defaults, disable auto-run)",
+    "Security update management (critical patches within 14 days)",
+    "User access control and MFA for cloud services",
+    "Malware protection"
+   ],
+   "evidence": [
+    "Device and software inventory",
+    "Firewall rule review",
+    "Patch compliance report",
+    "Admin account list and MFA settings",
+    "Anti-malware configuration"
+   ],
+   "cert": [
+    "Submit the self-assessment to the certification body",
+    "CE Plus technical audit within 3 months",
+    "Renew every 12 months"
+   ]
+  },
+  {
+   "id": "nist-csf",
+   "n": "NIST CSF 2.0",
+   "cat": "Security assurance",
+   "scope": [
+    "Set scope and mission priorities",
+    "Build the current organisational profile",
+    "Choose a target implementation tier (1 to 4)"
+   ],
+   "gap": "Gap between current and target profile across Govern, Identify, Protect, Detect, Respond, Recover",
+   "controls": [
+    "Govern: strategy, roles and supply chain risk (GV)",
+    "Identify: asset management and risk assessment (ID.AM, ID.RA)",
+    "Protect: identity, access and data security (PR.AA, PR.DS)",
+    "Detect: continuous monitoring (DE.CM)",
+    "Respond: incident management (RS.MA)",
+    "Recover: incident recovery plan execution (RC.RP)"
+   ],
+   "evidence": [
+    "Current and target profiles",
+    "Asset inventory",
+    "Cyber risk assessment",
+    "Incident response plan",
+    "Monitoring and alerting coverage",
+    "Recovery test results"
+   ],
+   "cert": [
+    "Prioritised action plan",
+    "Board reporting on profile progress",
+    "Periodic profile reassessment"
+   ]
+  },
+  {
+   "id": "nist-800-53",
+   "n": "NIST SP 800-53 Rev 5",
+   "cat": "Government & defence",
+   "scope": [
+    "Categorise the system with FIPS 199 (Low, Moderate, High)",
+    "Select the baseline and tailor controls",
+    "Define the authorisation boundary"
+   ],
+   "gap": "Control assessment against the selected baseline using SP 800-53A",
+   "controls": [
+    "Access control (AC)",
+    "Audit and accountability (AU)",
+    "Configuration management (CM)",
+    "Contingency planning (CP)",
+    "Identification and authentication (IA)",
+    "Supply chain risk management (SR)"
+   ],
+   "evidence": [
+    "System Security Plan",
+    "Control implementation statements",
+    "Security assessment report",
+    "POA&M",
+    "Contingency plan test",
+    "Continuous monitoring strategy"
+   ],
+   "cert": [
+    "Independent assessment",
+    "Authorisation decision (ATO)",
+    "Continuous monitoring"
+   ]
+  },
+  {
+   "id": "fedramp",
+   "n": "FedRAMP",
+   "cat": "Government & defence",
+   "scope": [
+    "Pick the pathway (20x or Rev5) and impact level",
+    "Define the authorisation boundary and data flows",
+    "Identify agency sponsor and leveraged services"
+   ],
+   "gap": "Readiness gap against FedRAMP baseline controls and data requirements",
+   "controls": [
+    "Multi-factor authentication and FIPS 140 validated crypto",
+    "Vulnerability scanning and remediation SLAs",
+    "Configuration baselines and change control",
+    "Incident response with US-CERT reporting",
+    "Supply chain risk management",
+    "Continuous monitoring deliverables"
+   ],
+   "evidence": [
+    "System Security Plan with appendices",
+    "CIS/CRM workbook",
+    "Monthly vulnerability scans",
+    "Security Assessment Plan and Report (3PAO)",
+    "POA&M",
+    "Incident response plan test"
+   ],
+   "cert": [
+    "3PAO assessment",
+    "Authorisation (agency or FedRAMP board)",
+    "Monthly continuous monitoring"
+   ]
+  },
+  {
+   "id": "cmmc",
+   "n": "CMMC 2.0",
+   "cat": "Government & defence",
+   "scope": [
+    "Determine the required level (1, 2 or 3) from DFARS clauses",
+    "Scope CUI and FCI assets, including specialised assets",
+    "Map external service providers"
+   ],
+   "gap": "Gap assessment against the 110 NIST SP 800-171 practices",
+   "controls": [
+    "Access control and MFA (AC, IA)",
+    "Audit logging and review (AU)",
+    "Configuration management (CM)",
+    "Incident response (IR)",
+    "Media protection and CUI marking (MP)",
+    "System and communications protection, FIPS crypto (SC)"
+   ],
+   "evidence": [
+    "System Security Plan",
+    "POA&M with closure evidence",
+    "Network diagram and CUI data flow",
+    "SPRS score submission",
+    "Access and audit log reviews",
+    "Incident response test record"
+   ],
+   "cert": [
+    "Self-assessment (Level 1, some Level 2)",
+    "C3PAO assessment (Level 2) or DIBCAC (Level 3)",
+    "Annual affirmation"
+   ]
+  },
+  {
+   "id": "ism",
+   "n": "Australian ISM",
+   "cat": "Government & defence",
+   "scope": [
+    "Determine system classification (NC, OS, PROTECTED and above)",
+    "Select applicable controls",
+    "Identify the authorising officer"
+   ],
+   "gap": "Control applicability and gap assessment by guideline",
+   "controls": [
+    "Cyber security governance and roles",
+    "Essential Eight mitigation strategies",
+    "System hardening",
+    "System management and patching",
+    "Logging and monitoring",
+    "Cryptography"
+   ],
+   "evidence": [
+    "System security plan",
+    "Security risk management plan",
+    "Incident response plan",
+    "Continuous monitoring plan",
+    "Essential Eight maturity evidence"
+   ],
+   "cert": [
+    "IRAP assessment",
+    "System authorisation",
+    "Ongoing monitoring"
+   ]
+  },
+  {
+   "id": "nzism",
+   "n": "NZISM",
+   "cat": "Government & defence",
+   "scope": [
+    "Determine classification (Unclassified to Top Secret)",
+    "Identify systems for certification",
+    "Assign roles: CISO, ITSM, system owner"
+   ],
+   "gap": "Gap assessment against MUST and SHOULD controls",
+   "controls": [
+    "Information security governance",
+    "Physical and personnel security",
+    "Access control and passwords",
+    "Network security",
+    "Cryptography",
+    "Incident management"
+   ],
+   "evidence": [
+    "System security plan",
+    "Risk assessment",
+    "Standard operating procedures",
+    "Incident response plan",
+    "Certification report"
+   ],
+   "cert": [
+    "System certification",
+    "Accreditation",
+    "Annual review"
+   ]
+  },
+  {
+   "id": "itar",
+   "n": "ITAR",
+   "cat": "Trade & export",
+   "scope": [
+    "Confirm jurisdiction and USML category",
+    "Register with DDTC",
+    "Identify foreign persons with access to technical data"
+   ],
+   "gap": "Export compliance programme gap review",
+   "controls": [
+    "Classification of articles and technical data",
+    "Technology control plan for deemed exports",
+    "Licence and agreement management (DSP-5, TAA)",
+    "Recordkeeping for 5 years",
+    "Screening against restricted party lists",
+    "Voluntary disclosure procedure"
+   ],
+   "evidence": [
+    "DDTC registration",
+    "Commodity jurisdiction or self-classification records",
+    "Technology control plan",
+    "Licences and agreements",
+    "Training records"
+   ],
+   "cert": [
+    "Internal audit",
+    "Management certification",
+    "Annual registration renewal"
+   ]
+  },
+  {
+   "id": "ear",
+   "n": "EAR (US export)",
+   "cat": "Trade & export",
+   "scope": [
+    "Determine jurisdiction (EAR vs ITAR)",
+    "Classify items (ECCN or EAR99)",
+    "Map destinations, end users and end uses"
+   ],
+   "gap": "Export compliance programme review against BIS guidance",
+   "controls": [
+    "Classification process",
+    "Licence determination via Country Chart",
+    "Licence exception use (ENC, TSU, STA)",
+    "Restricted party screening",
+    "Red flag and end-use checks",
+    "Recordkeeping (5 years)"
+   ],
+   "evidence": [
+    "Classification matrix",
+    "Screening logs",
+    "Licences and exception records",
+    "Export compliance manual",
+    "Training records"
+   ],
+   "cert": [
+    "Internal audit",
+    "Management commitment statement",
+    "Periodic review"
+   ]
+  },
+  {
+   "id": "gdpr",
+   "n": "GDPR",
+   "cat": "Privacy",
+   "scope": [
+    "Map processing activities and decide controller or processor role",
+    "Record lawful basis for each purpose (Art. 6, Art. 9)",
+    "Identify international transfers (Chapter V)"
+   ],
+   "gap": "Gap assessment against Art. 5 principles and accountability duties",
+   "controls": [
+    "Records of processing activities (Art. 30)",
+    "Privacy notices (Art. 13, 14)",
+    "Data subject rights handled within one month (Art. 12 to 22)",
+    "DPIA for high-risk processing (Art. 35)",
+    "Processor agreements (Art. 28) and transfer safeguards",
+    "Breach notification within 72 hours (Art. 33, 34)"
+   ],
+   "evidence": [
+    "Record of processing activities",
+    "Published privacy notice",
+    "DSAR log with response times",
+    "DPIA reports",
+    "Signed DPAs and SCCs",
+    "Breach register"
+   ],
+   "cert": [
+    "Appoint DPO where required (Art. 37)",
+    "Accountability review",
+    "Ongoing monitoring"
+   ]
+  },
+  {
+   "id": "ccpa",
+   "n": "CCPA / CPRA",
+   "cat": "Privacy",
+   "scope": [
+    "Test business thresholds",
+    "Map personal and sensitive personal information",
+    "Classify vendors: service provider, contractor, third party"
+   ],
+   "gap": "Gap review against CCPA regulations",
+   "controls": [
+    "Notice at collection and privacy policy",
+    "Consumer request handling (know, delete, correct)",
+    "Do Not Sell or Share and GPC signals",
+    "Limit use of sensitive personal information",
+    "Service provider contract terms",
+    "Risk assessments and cybersecurity audits"
+   ],
+   "evidence": [
+    "Privacy policy",
+    "Request log with response times",
+    "Opt-out mechanism test",
+    "Vendor contracts",
+    "Data inventory"
+   ],
+   "cert": [
+    "Annual privacy policy update",
+    "Metrics disclosure where required",
+    "Ongoing monitoring"
+   ]
+  },
+  {
+   "id": "hipaa",
+   "n": "HIPAA",
+   "cat": "Privacy",
+   "scope": [
+    "Determine covered entity or business associate status",
+    "Map where ePHI is created, received, stored and transmitted",
+    "Inventory business associate agreements (BAAs)"
+   ],
+   "gap": "Security Rule risk analysis (45 CFR 164.308(a)(1))",
+   "controls": [
+    "Risk analysis and risk management plan",
+    "Access controls, unique user IDs and automatic logoff (164.312(a))",
+    "Audit controls and log review (164.312(b))",
+    "Encryption of ePHI at rest and in transit",
+    "Workforce training and sanctions policy",
+    "Breach notification within 60 days (Breach Notification Rule)"
+   ],
+   "evidence": [
+    "Documented risk analysis",
+    "Signed BAAs",
+    "Policies and procedures (retained 6 years)",
+    "Training records",
+    "Access and audit log reviews",
+    "Contingency plan and backup test results"
+   ],
+   "cert": [
+    "Internal HIPAA audit",
+    "Remediate risk analysis findings",
+    "Annual review (optional HITRUST certification)"
+   ]
+  },
+  {
+   "id": "dpdpa",
+   "n": "India DPDPA",
+   "cat": "Privacy",
+   "scope": [
+    "Determine Data Fiduciary or Processor role",
+    "Check Significant Data Fiduciary status",
+    "Map personal data and consent flows"
+   ],
+   "gap": "Gap assessment against the DPDP Act and Rules 2025",
+   "controls": [
+    "Consent notices in clear language",
+    "Consent manager integration",
+    "Data Principal rights handling",
+    "Children's data and verifiable parental consent",
+    "Breach notification to the Board",
+    "Retention and erasure"
+   ],
+   "evidence": [
+    "Notice templates",
+    "Consent records",
+    "Rights request log",
+    "Breach procedure",
+    "Processor contracts"
+   ],
+   "cert": [
+    "DPO appointment (SDF)",
+    "Periodic DPIA and audit (SDF)",
+    "Ongoing monitoring"
+   ]
+  },
+  {
+   "id": "lgpd",
+   "n": "Brazil LGPD",
+   "cat": "Privacy",
+   "scope": [
+    "Map processing and legal bases (Art. 7, 11)",
+    "Identify controller and operator roles",
+    "Map international transfers"
+   ],
+   "gap": "Gap assessment against LGPD and ANPD regulations",
+   "controls": [
+    "Appoint the encarregado (DPO)",
+    "Data subject rights process",
+    "RIPD (impact report)",
+    "Security measures (Art. 46)",
+    "Incident notification to ANPD",
+    "International transfer mechanisms"
+   ],
+   "evidence": [
+    "Processing records",
+    "Privacy notice",
+    "RIPD",
+    "Incident register",
+    "Contracts with operators"
+   ],
+   "cert": [
+    "Internal review",
+    "ANPD readiness",
+    "Ongoing monitoring"
+   ]
+  },
+  {
+   "id": "vn-pdpl",
+   "n": "Vietnam PDPL",
+   "cat": "Privacy",
+   "scope": [
+    "Classify basic and sensitive personal data",
+    "Determine roles under Law 91/2025",
+    "Map cross-border transfers"
+   ],
+   "gap": "Gap analysis against the PDPL and Decree 356/2025",
+   "controls": [
+    "Consent and notice",
+    "Data subject rights fulfilment",
+    "Processing impact assessment",
+    "Cross-border transfer impact assessment",
+    "Breach notification",
+    "DPO or protection department"
+   ],
+   "evidence": [
+    "Impact assessment dossiers",
+    "Consent records",
+    "Rights log",
+    "Breach procedure",
+    "Policies"
+   ],
+   "cert": [
+    "File assessments with the authority",
+    "Internal audit",
+    "Ongoing monitoring"
+   ]
+  },
+  {
+   "id": "iso27701",
+   "n": "ISO/IEC 27701",
+   "cat": "Privacy",
+   "scope": [
+    "Extend ISMS scope to privacy (PIMS)",
+    "Determine PII controller or processor role",
+    "Identify applicable privacy laws"
+   ],
+   "gap": "Gap assessment against PIMS clauses and Annex A controls",
+   "controls": [
+    "Privacy risk assessment",
+    "Records of processing",
+    "Privacy by design and default",
+    "Data subject rights",
+    "PII sharing and transfer",
+    "Privacy SoA"
+   ],
+   "evidence": [
+    "PIMS scope",
+    "Privacy risk register",
+    "Privacy SoA",
+    "ROPA",
+    "Internal audit report"
+   ],
+   "cert": [
+    "Certification audit alongside ISO 27001",
+    "Surveillance audits",
+    "Recertification"
+   ]
+  },
+  {
+   "id": "dora",
+   "n": "DORA",
+   "cat": "Financial & resilience",
+   "scope": [
+    "Confirm entity type (Art. 2) and whether the simplified framework applies (Art. 16)",
+    "Identify critical or important functions",
+    "Inventory ICT third-party providers for the Register of Information"
+   ],
+   "gap": "Gap assessment across the five pillars: ICT risk, incidents, testing, third parties, information sharing",
+   "controls": [
+    "ICT risk management framework approved by the management body (Art. 5, 6)",
+    "ICT asset and dependency mapping (Art. 8)",
+    "Major incident classification and reporting at 4h, 72h and 1 month (Art. 17 to 19)",
+    "Resilience testing programme, TLPT where required (Art. 24 to 27)",
+    "ICT third-party contracts with Art. 30 provisions",
+    "Exit strategies and concentration risk (Art. 28, 29)"
+   ],
+   "evidence": [
+    "Management body approval of the ICT risk framework",
+    "Register of Information (ITS template)",
+    "Incident classification procedure and log",
+    "Resilience test results with remediation",
+    "ICT business continuity and recovery plans",
+    "Third-party contracts mapped to Art. 30"
+   ],
+   "cert": [
+    "Submit the Register of Information to the competent authority",
+    "Internal audit of the ICT risk framework",
+    "Annual review reported to the management body"
+   ]
+  },
+  {
+   "id": "nis2",
+   "n": "NIS2",
+   "cat": "Financial & resilience",
+   "scope": [
+    "Classify as essential or important entity",
+    "Register with the national authority (Art. 27)",
+    "Identify services and supply chain in scope"
+   ],
+   "gap": "Gap assessment against the ten Art. 21(2) measures",
+   "controls": [
+    "Management body approval and training (Art. 20)",
+    "Risk analysis and security policies (Art. 21(2)(a))",
+    "Incident handling and 24h / 72h / 1 month reporting (Art. 23)",
+    "Business continuity, backup and crisis management",
+    "Supply chain security",
+    "MFA, cryptography and access control"
+   ],
+   "evidence": [
+    "Management approval minutes",
+    "Risk assessment",
+    "Incident reporting procedure",
+    "BIA and tested restore evidence",
+    "Supplier security assessments",
+    "Training records"
+   ],
+   "cert": [
+    "Internal audit",
+    "Supervisory readiness",
+    "Annual review"
+   ]
+  },
+  {
+   "id": "pci",
+   "n": "PCI DSS v4.0.1",
+   "cat": "Financial & resilience",
+   "scope": [
+    "Determine merchant or service provider level",
+    "Define and reduce CDE scope with segmentation",
+    "Choose SAQ type or Report on Compliance"
+   ],
+   "gap": "Gap assessment against the 12 requirements including v4.0 future-dated items",
+   "controls": [
+    "Network security controls (Req 1)",
+    "Protect stored account data, render PAN unreadable (Req 3)",
+    "Strong cryptography in transit (Req 4)",
+    "Secure software and vulnerability management (Req 5, 6)",
+    "MFA for all CDE access (Req 8.4)",
+    "Logging, ASV scans and penetration testing (Req 10, 11)"
+   ],
+   "evidence": [
+    "Network and cardholder data flow diagrams",
+    "Quarterly ASV scan reports",
+    "Penetration test including segmentation",
+    "Targeted risk analyses",
+    "Access reviews",
+    "Incident response plan test"
+   ],
+   "cert": [
+    "SAQ or QSA Report on Compliance",
+    "Attestation of Compliance",
+    "Submit to acquirer"
+   ]
+  },
+  {
+   "id": "swift",
+   "n": "SWIFT CSP",
+   "cat": "Financial & resilience",
+   "scope": [
+    "Identify architecture type (A1, A2, A3, A4, B)",
+    "Define the secure zone",
+    "List mandatory and advisory controls in scope"
+   ],
+   "gap": "Gap assessment against CSCF v2026 controls",
+   "controls": [
+    "Restrict internet access and segregate critical systems",
+    "Reduce attack surface and vulnerabilities",
+    "Physically secure the environment",
+    "Prevent credential compromise and MFA",
+    "Manage identities and segregate privileges",
+    "Detect anomalous activity and plan incident response"
+   ],
+   "evidence": [
+    "Architecture diagram",
+    "Independent assessment report",
+    "Hardening evidence",
+    "MFA configuration",
+    "Log review records"
+   ],
+   "cert": [
+    "Independent assessment",
+    "KYC-SA attestation",
+    "Annual re-attestation"
+   ]
+  },
+  {
+   "id": "sox",
+   "n": "SOX ITGC",
+   "cat": "Financial & resilience",
+   "scope": [
+    "Scope in-scope systems from significant accounts",
+    "Identify IPE and key reports",
+    "Map system layers (application, database, OS)"
+   ],
+   "gap": "Design walkthrough of the four ITGC domains",
+   "controls": [
+    "Access to programs and data",
+    "Program changes with segregation",
+    "Computer operations (jobs, backups)",
+    "Program development",
+    "User access reviews",
+    "Privileged access monitoring"
+   ],
+   "evidence": [
+    "Risk and control matrix",
+    "User access review sign-offs",
+    "Change tickets sample",
+    "Job monitoring logs",
+    "Termination evidence"
+   ],
+   "cert": [
+    "Test of design",
+    "Test of operating effectiveness",
+    "Deficiency evaluation and remediation"
+   ]
+  },
+  {
+   "id": "tprm",
+   "n": "Third-party risk (TPRM)",
+   "cat": "Financial & resilience",
+   "scope": [
+    "Build the vendor inventory",
+    "Tier vendors by inherent risk",
+    "Define due diligence per tier"
+   ],
+   "gap": "Programme gap review against framework requirements",
+   "controls": [
+    "Due diligence questionnaires",
+    "SOC 2 report review",
+    "Contract security addenda",
+    "Ongoing monitoring",
+    "Offboarding",
+    "Fourth-party risk"
+   ],
+   "evidence": [
+    "Vendor inventory",
+    "Completed questionnaires",
+    "SOC report reviews",
+    "Contracts",
+    "Monitoring records"
+   ],
+   "cert": [
+    "Programme review",
+    "Board reporting",
+    "Annual reassessment"
+   ]
+  },
+  {
+   "id": "eu-ai-act",
+   "n": "EU AI Act",
+   "cat": "AI governance",
+   "scope": [
+    "Inventory AI systems and decide your role (provider, deployer, importer, distributor)",
+    "Classify risk tier: prohibited, high-risk (Annex I, III), limited, minimal",
+    "Identify general-purpose AI models"
+   ],
+   "gap": "Gap assessment against obligations for your role and risk tier",
+   "controls": [
+    "Prohibited practices screening (Art. 5) and AI literacy (Art. 4)",
+    "Risk management system (Art. 9)",
+    "Data governance (Art. 10)",
+    "Technical documentation and logging (Art. 11, 12, Annex IV)",
+    "Transparency and human oversight (Art. 13, 14, 50)",
+    "Accuracy, robustness, cybersecurity and QMS (Art. 15, 17)"
+   ],
+   "evidence": [
+    "AI system inventory and classification",
+    "Technical documentation (Annex IV)",
+    "Data governance records",
+    "Human oversight procedure",
+    "EU declaration of conformity",
+    "Post-market monitoring plan"
+   ],
+   "cert": [
+    "Conformity assessment and CE marking",
+    "Registration in the EU database (Art. 49)",
+    "Post-market monitoring and serious incident reporting"
+   ]
+  },
+  {
+   "id": "iso42001",
+   "n": "ISO/IEC 42001",
+   "cat": "AI governance",
+   "scope": [
+    "Define AIMS scope and AI roles",
+    "List AI systems and stakeholders",
+    "Approve the AI policy"
+   ],
+   "gap": "Gap assessment against Clauses 4 to 10 and Annex A",
+   "controls": [
+    "AI risk assessment",
+    "AI system impact assessment",
+    "Data quality and provenance",
+    "AI lifecycle controls",
+    "Transparency to users",
+    "Third-party AI supplier controls"
+   ],
+   "evidence": [
+    "AI policy",
+    "AI risk register",
+    "Impact assessments",
+    "Statement of Applicability",
+    "Internal audit report"
+   ],
+   "cert": [
+    "Stage 1 audit",
+    "Stage 2 audit",
+    "Surveillance audits"
+   ]
+  },
+  {
+   "id": "nist-ai-rmf",
+   "n": "NIST AI RMF",
+   "cat": "AI governance",
+   "scope": [
+    "Set context and AI use cases",
+    "Define risk tolerance",
+    "Assign accountability"
+   ],
+   "gap": "Profile against GOVERN, MAP, MEASURE, MANAGE",
+   "controls": [
+    "Govern: policies and accountability",
+    "Map: context and impacts",
+    "Measure: testing, bias and robustness",
+    "Manage: prioritise and respond to risks",
+    "Third-party AI risk",
+    "Incident response for AI"
+   ],
+   "evidence": [
+    "AI risk profile",
+    "Model cards",
+    "Bias and performance test results",
+    "Risk register",
+    "Governance minutes"
+   ],
+   "cert": [
+    "Executive review",
+    "Periodic re-measurement",
+    "Continuous improvement"
+   ]
+  },
+  {
+   "id": "eu-cra",
+   "n": "EU Cyber Resilience Act",
+   "cat": "Product & sector",
+   "scope": [
+    "Inventory products with digital elements",
+    "Classify Default, Class I, Class II or critical",
+    "Set the support period"
+   ],
+   "gap": "Gap assessment against Annex I essential requirements",
+   "controls": [
+    "Secure by design and default",
+    "Vulnerability handling process",
+    "SBOM",
+    "Security updates for the support period",
+    "Reporting actively exploited vulnerabilities in 24h",
+    "Technical documentation"
+   ],
+   "evidence": [
+    "Risk assessment",
+    "SBOM",
+    "Vulnerability disclosure policy",
+    "Technical file",
+    "EU declaration of conformity"
+   ],
+   "cert": [
+    "Conformity assessment route",
+    "CE marking",
+    "Post-market vulnerability handling"
+   ]
+  },
+  {
+   "id": "tisax",
+   "n": "TISAX",
+   "cat": "Product & sector",
+   "scope": [
+    "Choose assessment objectives and level (AL2, AL3)",
+    "Define the assessment scope (standard scope)",
+    "Register on the ENX portal"
+   ],
+   "gap": "Self-assessment against VDA ISA 6 maturity targets",
+   "controls": [
+    "Information security policies and organisation",
+    "Asset and access management",
+    "Prototype protection",
+    "Supplier management",
+    "Data protection",
+    "Physical security"
+   ],
+   "evidence": [
+    "VDA ISA self-assessment",
+    "Policies",
+    "Access reviews",
+    "Prototype protection evidence",
+    "Training records"
+   ],
+   "cert": [
+    "Audit provider assessment",
+    "Corrective action plan",
+    "Label publication on ENX"
+   ]
+  },
+  {
+   "id": "tsa",
+   "n": "TSA Security Directives",
+   "cat": "Product & sector",
+   "scope": [
+    "Confirm applicability (pipeline, rail, transit)",
+    "Identify critical cyber systems",
+    "Designate cybersecurity coordinator"
+   ],
+   "gap": "Gap against the Security Directive requirements",
+   "controls": [
+    "Network segmentation of IT and OT",
+    "Access control and MFA",
+    "Continuous monitoring and detection",
+    "Patch management",
+    "Incident response plan",
+    "Cybersecurity assessment plan"
+   ],
+   "evidence": [
+    "Cybersecurity Implementation Plan",
+    "Assessment Plan",
+    "Incident response test",
+    "MFA evidence",
+    "Segmentation evidence"
+   ],
+   "cert": [
+    "Submit CIP to TSA",
+    "Annual assessment plan",
+    "Report incidents to CISA"
+   ]
+  },
+  {
+   "id": "csrd",
+   "n": "CSRD / ESRS",
+   "cat": "Sustainability",
+   "scope": [
+    "Confirm scope and first reporting year",
+    "Map the value chain",
+    "Set up governance for sustainability reporting"
+   ],
+   "gap": "Double materiality assessment",
+   "controls": [
+    "Impact materiality assessment",
+    "Financial materiality assessment",
+    "ESRS 2 general disclosures",
+    "Topical standards for material topics (E1 climate and more)",
+    "Data collection controls",
+    "XBRL digital tagging"
+   ],
+   "evidence": [
+    "Double materiality assessment report",
+    "Data collection procedures",
+    "Climate transition plan",
+    "Sustainability statement draft",
+    "Limited assurance readiness"
+   ],
+   "cert": [
+    "Limited assurance engagement",
+    "Publish in management report",
+    "Annual cycle"
+   ]
+  },
+  {
+   "id": "saudi",
+   "n": "Saudi Arabia (NCA, SAMA, PDPL)",
+   "cat": "Regional",
+   "scope": [
+    "Determine which Saudi regulations apply",
+    "Identify the regulator and sector",
+    "Map data residency needs"
+   ],
+   "gap": "Gap assessment against NCA ECC and sector frameworks",
+   "controls": [
+    "Cybersecurity governance",
+    "Cybersecurity defence",
+    "Resilience",
+    "Third-party and cloud security",
+    "Industrial control systems",
+    "PDPL compliance"
+   ],
+   "evidence": [
+    "Cybersecurity strategy",
+    "Risk assessment",
+    "Policies",
+    "Compliance self-assessment",
+    "PDPL records"
+   ],
+   "cert": [
+    "Regulator assessment",
+    "Remediation plan",
+    "Periodic review"
+   ]
+  },
+  {
+   "id": "uae",
+   "n": "UAE (PDPL, DIFC, ADGM)",
+   "cat": "Regional",
+   "scope": [
+    "Determine jurisdiction (mainland, DIFC, ADGM)",
+    "Identify sector regulators",
+    "Map data flows"
+   ],
+   "gap": "Gap assessment per applicable regime",
+   "controls": [
+    "Data protection obligations",
+    "Breach notification",
+    "Cross-border transfers",
+    "Information assurance standards",
+    "Outsourcing controls",
+    "DPO appointment"
+   ],
+   "evidence": [
+    "Processing records",
+    "Privacy notice",
+    "Breach procedure",
+    "Transfer assessments",
+    "Policies"
+   ],
+   "cert": [
+    "Regulator readiness",
+    "Internal audit",
+    "Ongoing monitoring"
+   ]
+  },
+  {
+   "id": "wcag",
+   "n": "WCAG 2.2",
+   "cat": "Accessibility",
+   "scope": [
+    "Choose the target level (AA)",
+    "Define pages, apps and documents in scope",
+    "Pick assistive technologies to test"
+   ],
+   "gap": "Accessibility audit against WCAG 2.2 success criteria",
+   "controls": [
+    "Text alternatives",
+    "Keyboard accessibility",
+    "Colour contrast",
+    "Focus visible and not obscured",
+    "Forms and error identification",
+    "Accessible authentication"
+   ],
+   "evidence": [
+    "Audit report",
+    "Remediation tracker",
+    "Assistive technology test results",
+    "Accessibility statement"
+   ],
+   "cert": [
+    "Re-test",
+    "Publish accessibility statement",
+    "Periodic audit"
+   ]
+  },
+  {
+   "id": "section-508",
+   "n": "Section 508",
+   "cat": "Accessibility",
+   "scope": [
+    "Identify federal ICT in scope",
+    "Map to WCAG 2.0 AA via the Revised 508 Standards",
+    "Determine exceptions"
+   ],
+   "gap": "Conformance testing against 508 and WCAG",
+   "controls": [
+    "Web content conformance",
+    "Software and mobile accessibility",
+    "PDF and document accessibility",
+    "Support documentation",
+    "Procurement language",
+    "Remediation plan"
+   ],
+   "evidence": [
+    "VPAT or ACR",
+    "Test results",
+    "Remediation plan",
+    "Accessible document samples"
+   ],
+   "cert": [
+    "Publish ACR",
+    "Agency review",
+    "Periodic re-test"
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "k": "problem",
+   "n": "Problem statement",
+   "d": "What you want to achieve, why it matters, and by when."
+  },
+  {
+   "k": "scope",
+   "n": "Scope & applicability",
+   "d": "Decide what is in scope for each framework."
+  },
+  {
+   "k": "gap",
+   "n": "Gap assessment",
+   "d": "Compare where you are against what each framework requires."
+  },
+  {
+   "k": "remediation",
+   "n": "Remediation plan",
+   "d": "Turn gaps into owned, dated work."
+  },
+  {
+   "k": "implement",
+   "n": "Implement controls",
+   "d": "Put the key controls in place."
+  },
+  {
+   "k": "evidence",
+   "n": "Evidence",
+   "d": "Upload proof for each request. Each upload goes to the bell for review, and counts once approved."
+  },
+  {
+   "k": "audit",
+   "n": "Audit & go-live",
+   "d": "Readiness review, external assessment and keeping it running."
+  }
+ ],
+ "generic": {
+  "problem": [
+   "Confirm the business objective and how success is measured",
+   "Name an executive sponsor and a compliance owner",
+   "Agree the target date and budget"
+  ],
+  "gap": [
+   "Interview control owners and collect current documents",
+   "Rate each requirement as met, partial or missing"
+  ],
+  "remediation": [
+   "Merge all gaps into one risk-ranked register",
+   "Map overlapping controls across frameworks to avoid duplicate work",
+   "Give every gap an owner and a due date",
+   "Get sponsor sign-off on the plan"
+  ],
+  "audit": [
+   "Internal readiness review of all approved evidence",
+   "Close or formally accept residual risks"
+  ]
+ }
+}
